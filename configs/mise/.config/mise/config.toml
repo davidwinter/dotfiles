@@ -87,6 +87,7 @@ claude-code = "latest"
 node = "lts"
 uv = "latest"
 herdr = "latest"
+restic = "latest"
 "github:sinelaw/fresh" = "latest"
 
 # System packages and apps, installed by mise bootstrap with each platform's
