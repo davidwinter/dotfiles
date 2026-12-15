@@ -11,3 +11,4 @@
 "brew-cask:alfred" = { env = "dotfiles-skip" } # not needed on the server
 "brew-cask:fuse-t" = { env = "dotfiles-skip" } # not needed on the server
 "brew-cask:cryptomator" = { env = "dotfiles-skip" } # not needed on the server
+"brew-cask:keepingyouawake" = { env = "dotfiles-skip" } # not needed on the server
