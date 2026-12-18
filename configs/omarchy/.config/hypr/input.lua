@@ -6,10 +6,12 @@
 -- in step; a layout set here would be out of step with Fcitx5.
 
 -- Natural scrolling on trackpads. Mice keep the default (input.natural_scroll).
+-- Tap to click off: only a physical press clicks.
 hl.config({
   input = {
     touchpad = {
       natural_scroll = true,
+      tap_to_click = false,
     },
   },
 })
