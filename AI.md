@@ -135,7 +135,7 @@ dotfiles/
 | `dotfiles-omarchy` | Omarchy (`dotfiles-is-omarchy`) | Hyprland `bindings.lua`, `autostart.lua` and `input.lua` (natural trackpad scrolling); the bar clock (`shell-clock.json`, merged into `shell.json`) |
 | `dotfiles-wsl` | WSL (`dotfiles-is-wsl`) | `config-wsl` |
 | `dotfiles-1password` | The 1Password app is installed (`dotfiles-has-1password`), however you're connected | `config-1password`, `git-ssh-sign`, the `op-ssh-sign` link, the macOS agent socket link |
-| `dotfiles-host-<hostname>` | Always, for this machine (hostname without domain, lowercase) | One machine's overrides, e.g. packages it skips (`config.dotfiles-host-woolley-mac-mini.toml`) |
+| `dotfiles-host-<hostname>` | Always, for this machine (hostname without domain, lowercase) | One machine's overrides, e.g. packages it skips (`config.dotfiles-host-homelab-shared.toml`) |
 
 Naming a module with no file is harmless. Prefer an `os` key or a package-manager prefix in the shared config; use a module only when nothing there can express the condition. Within a module, `variants = [{ os = "macos" }]` limits an entry to one OS (variants can change an entry's target but not its source, so use one named entry per OS when the source differs).
 
